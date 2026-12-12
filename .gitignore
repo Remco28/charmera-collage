@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Agent Office files: never committed
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+
+# Frank's voice transcript (About page work): local only, never published
+review/loop/transcript.md
